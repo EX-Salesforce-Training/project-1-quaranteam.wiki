@@ -1,0 +1,38 @@
+# Welcome to the project-1-quaranteam wiki!
+
+## We are project QuaranTeam, here to provide you with the very best postal service app, with naturally the very best documentation. Team members are Cedaesha, Dara, and Xia. This project is part of the Revature Salesforce Administrator and Platform Developer Certification process. 
+
+### Day 1)
+_**On this day our team:**_
+
+**Explored trailheads to build foundational skills and knowledge**
+* https://trailhead.salesforce.com/en/content/learn/modules/user-story-creation
+* https://trailhead.salesforce.com/content/learn/projects/set-up-a-community
+* https://trailhead.salesforce.com/content/learn/modules/visualforce_fundamentals 
+**Set up team roles:**
+* Cedaesha as Project Lead
+* Xia as Scrum Master
+
+### Day 2)
+_**On this day our team:**_
+
+**Created User Epics**
+
+The Epic of the Customer:
+* A customer must create an account in order to access information about their packages.
+* A customer must be able to locate and or change their address and name (information) in the system so that their contact information is accurate.
+* A customer must be able to see all their packages, past, present, and future, so that they can know the delivery status (and be able to notify support if any packages are missing).
+* A customer must see list of past deliveries to check if a package is missing or if there were any errors in delivery.
+* A user must be able to enter a tracking code and find shipping details in order to find information about a specific package.
+
+The Epic of the Support Representative:
+* A service rep must be able to note and resolve customer issues to provide excellent customer service.
+* A service rep must be able to provide updates to customers and team about open issues to ensure efficient handling.
+* A service rep must be able to see past issues so that the rep can make sure issues were resolved and also gain insight from past resolved cases.
+
+The Epic of the Sales Representative:
+* A salesperson must be able to create campaigns in order to grow the customer base.
+* A salesperson must be able to offer different prices and insurance to customers or companies as a product based on their engagement level to create a returning customer base.
+* A salesperson must be able to create reports and get insight on which campaigns are most effective so that the sales team knows where to focus efforts
+
+
