@@ -9,6 +9,7 @@ _**On this day our team:**_
 * https://trailhead.salesforce.com/en/content/learn/modules/user-story-creation
 * https://trailhead.salesforce.com/content/learn/projects/set-up-a-community
 * https://trailhead.salesforce.com/content/learn/modules/visualforce_fundamentals 
+
 **Set up team roles:**
 * Cedaesha as Project Lead
 * Xia as Scrum Master
