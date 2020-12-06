@@ -21,6 +21,13 @@ Discussed project involvement:
 Some roadblocks:
 * Figuring out a way to work on projects together because Discord is not functioning properly
 
+### Day 4 Standup
+* Discussed need to reorganize project board
+* Worked on Community users and visualforce page
+
+### Day 5 Standup
+* Quickly talked about Google Presentation
+* Figured out project board and delegated some tasks
 
 
 
