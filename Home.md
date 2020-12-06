@@ -36,4 +36,33 @@ The Epic of the Sales Representative:
 * A salesperson must be able to offer different prices and insurance to customers or companies as a product based on their engagement level to create a returning customer base.
 * A salesperson must be able to create reports and get insight on which campaigns are most effective so that the sales team knows where to focus efforts
 
+### Day 3)
+_**On this day our team:**_
 
+**Set Up Project Board**
+* Organized tasks into smaller portions to make workload clear 
+
+**Added Support Functionality to VisualForce Page**
+* Created a visualforce page through a wizard
+* Created test accounts to sign into community page
+* Created and tested chat with an agent feature
+
+### Day 4)
+_**On this day our team:**_
+
+**Worked on Presentation**
+* Created a Google Presentation
+* Researched Heroku and Salesforce
+* Captured screenshots of work done to create communities
+
+### Day 5)
+_**On this day our team:**_
+
+**Finalized Project Board**
+* Divided user stories into manageable tasks
+* Assigned ourselves tasks for the weekend
+
+**Project Work**
+* Brought teammates up to speed on chat functionality
+* Worked out bugs in uploading org to Github
+* Replicated Orgs for individual testing
