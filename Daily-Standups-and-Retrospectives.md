@@ -29,6 +29,20 @@ Some roadblocks:
 * Quickly talked about Google Presentation
 * Figured out project board and delegated some tasks
 
+### Day 7 Standup
+* Xia - set up org and created ERD, branched off DAra1 branch
+* Dara - worked on GH, worked on setting up homepage
+* Cedaesha - replicated org somewhat successfully, organized backlog, worked on powerpoint
 
+## Retrospective
 
+### Retrospective 1:
+
+Last week- we split tasks into bite size chunks (Cedaesha and Xia)
+Dara - setting the visual force page, community, service cloud stuff chat agent, 
+Creating profiles, support and sales, community user profile
+Xia - learning alongside Dara when creating community stuff
+Review what was created as a group the next day
+We were having communication issues with Discord and Zoom
+Roadblocks: setting up org, posting org to git, communication
 
