@@ -66,3 +66,9 @@ _**On this day our team:**_
 * Brought teammates up to speed on chat functionality
 * Worked out bugs in uploading org to Github
 * Replicated Orgs for individual testing
+
+### Day 6)
+* Created ERD
+![Imgur](https://i.imgur.com/uNpB25y.png)
+* Created Visualforce Tracking Page
+* Created Visualforce Home Page
