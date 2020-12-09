@@ -1,14 +1,14 @@
 ## Daily Standups 
 
-### Day 1 Standup)
+### Day 1 - 11/30 - Standup)
 * Defined team roles
 * Shared trailhead information
 
-### Day 2 Standup)
+### Day 2 - 12/1/ - Standup)
 * Reviewed yesterday's content
 * Checked in about what we will do next, namely create user stories and epics
 
-### Day 3 Standup)
+### Day 3 - 12/2 - Standup)
 * Reviewed yesterday's course content
 Discussed project involvement: 
 * Dara uploaded org to wiki and created a branch in git
@@ -21,15 +21,15 @@ Discussed project involvement:
 Some roadblocks:
 * Figuring out a way to work on projects together because Discord is not functioning properly
 
-### Day 4 Standup
+### Day 4 - 12/3 - Standup
 * Discussed need to reorganize project board
 * Worked on Community users and visualforce page
 
-### Day 5 Standup
+### Day 5 - 12/4 - Standup
 * Quickly talked about Google Presentation
 * Figured out project board and delegated some tasks
 
-### Day 7 Standup
+### Day 7 - 12/8 - Standup
 * Xia - set up org and created ERD, branched off DAra1 branch
 * Dara - worked on GH, worked on setting up homepage
 * Cedaesha - replicated org somewhat successfully, organized backlog, worked on powerpoint
