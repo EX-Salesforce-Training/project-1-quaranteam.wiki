@@ -2,7 +2,7 @@
 
 ## We are project QuaranTeam, here to provide you with the very best postal service app, with naturally the very best documentation. Team members are Cedaesha, Dara, and Xia. This project is part of the Revature Salesforce Administrator and Platform Developer Certification process. 
 
-### Day 1)
+### Day 1 - 11/30)
 _**On this day our team:**_
 
 **Explored trailheads to build foundational skills and knowledge**
@@ -14,7 +14,7 @@ _**On this day our team:**_
 * Cedaesha as Project Lead
 * Xia as Scrum Master
 
-### Day 2)
+### Day 2 - 12/1)
 _**On this day our team:**_
 
 **Created User Epics**
@@ -36,7 +36,7 @@ The Epic of the Sales Representative:
 * A salesperson must be able to offer different prices and insurance to customers or companies as a product based on their engagement level to create a returning customer base.
 * A salesperson must be able to create reports and get insight on which campaigns are most effective so that the sales team knows where to focus efforts
 
-### Day 3)
+### Day 3 - 12/2)
 _**On this day our team:**_
 
 **Set Up Project Board**
@@ -47,7 +47,7 @@ _**On this day our team:**_
 * Created test accounts to sign into community page
 * Created and tested chat with an agent feature
 
-### Day 4)
+### Day 4 - 12/3)
 _**On this day our team:**_
 
 **Worked on Presentation**
@@ -55,7 +55,7 @@ _**On this day our team:**_
 * Researched Heroku and Salesforce
 * Captured screenshots of work done to create communities
 
-### Day 5)
+### Day 5 - 12/4)
 _**On this day our team:**_
 
 **Finalized Project Board**
@@ -67,8 +67,13 @@ _**On this day our team:**_
 * Worked out bugs in uploading org to Github
 * Replicated Orgs for individual testing
 
-### Day 6)
+### Day 6 - 12/7)
 * Created ERD
 ![Imgur](https://i.imgur.com/uNpB25y.png)
 * Created Visualforce Tracking Page
 * Created Visualforce Home Page
+
+### Day 7 - 12/8)
+* Continued work on replicating orgs
+* Demonstrated pages structures
+* Presented Community & Heroku Project
