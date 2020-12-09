@@ -4,7 +4,7 @@
 * Defined team roles
 * Shared trailhead information
 
-### Day 2 - 12/1/ - Standup)
+### Day 2 - 12/1 - Standup)
 * Reviewed yesterday's content
 * Checked in about what we will do next, namely create user stories and epics
 
