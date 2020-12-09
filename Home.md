@@ -77,3 +77,8 @@ _**On this day our team:**_
 * Continued work on replicating orgs
 * Demonstrated pages structures
 * Presented Community & Heroku Project
+
+### Day 8 - 12/9)
+*Dara created Custom login page https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/PostalLogin
+*Dara created Homepage with examples. https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/NeedSupport
+*Dara uploaded new pages and controllers to git.
