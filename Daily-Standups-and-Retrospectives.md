@@ -34,6 +34,12 @@ Some roadblocks:
 * Dara - worked on GH, worked on setting up homepage
 * Cedaesha - replicated org somewhat successfully, organized backlog, worked on powerpoint
 
+### Day 8 - 12/9 - Standup
+* Xia - Replicated org and looked at videos for starting visualforce page
+* Dara - created a home page and a login page, uploaded to GIT, some CSS styling, created custom header and footer, created login screen
+* Cedaesha - Set up local org in VScode, went through back log, prepped to start working on a visualforce page
+
+
 ## Retrospective
 
 ### Retrospective 1:
