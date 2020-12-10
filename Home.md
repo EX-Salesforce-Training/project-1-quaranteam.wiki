@@ -88,3 +88,6 @@ _**On this day our team:**_
 
 * Added a list view to org to set up package info page
 ![Imgur](https://i.imgur.com/7q7Az2m.png)
+
+* Updated list view sharing settings so that only community users could see the view
+![Imgur](https://i.imgur.com/1UAucxn.png)
