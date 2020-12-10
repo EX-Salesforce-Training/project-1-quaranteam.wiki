@@ -87,4 +87,4 @@ _**On this day our team:**_
 * Dara uploaded new pages and controllers to git.
 
 * Added a list view to org to set up package info page
-[Imgur](https://imgur.com/7q7Az2m)
+![Imgur](https://imgur.com/7q7Az2m)
