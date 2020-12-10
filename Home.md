@@ -79,7 +79,12 @@ _**On this day our team:**_
 * Presented Community & Heroku Project
 
 ### Day 8 - 12/9)
-*Dara created Custom login page https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/PostalLogin .
-*Dara created Homepage with examples https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/NeedSupport
+* Dara created Custom login page:
+  https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/PostalLogin .
+* Dara created Homepage with examples:
+  https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/NeedSupport
 
-*Dara uploaded new pages and controllers to git.
+* Dara uploaded new pages and controllers to git.
+
+* Added a list view to org to set up package info page
+[Imgur](https://imgur.com/7q7Az2m)
