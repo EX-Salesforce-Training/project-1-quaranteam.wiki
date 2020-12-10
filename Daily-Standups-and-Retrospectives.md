@@ -39,6 +39,10 @@ Some roadblocks:
 * Dara - created a home page and a login page, uploaded to GIT, some CSS styling, created custom header and footer, created login screen
 * Cedaesha - Set up local org in VScode, went through back log, prepped to start working on a visualforce page
 
+### Day 9 - 12/10 - Standup
+* Xia - Set up custom list view - working where can see all their packages, roadblocks:  git branching
+* Dara - Worked on home page, designed, worked on tabs, put Apex buttons in the controller so that we have buttons in the header and footer, will work on making git branch the master
+* Cedaesha - Worked on editing home page, did experimentation with edit button, will work on editing template, roadblocks with git branching, will work on profile so a user can edit their account information
 
 ## Retrospective
 
