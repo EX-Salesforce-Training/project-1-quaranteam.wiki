@@ -91,3 +91,7 @@ _**On this day our team:**_
 
 * Updated list view sharing settings so that only community users could see the view
 ![Imgur](https://i.imgur.com/1UAucxn.png)
+
+### Day  9- 12/10)
+* Created Visualforce page called List Packages to display list view of mail objects. This way community users can see packages, but with the list view they are seeing all packages, not just their own:
+![Imgur](https://i.imgur.com/ye55vsA.png)
