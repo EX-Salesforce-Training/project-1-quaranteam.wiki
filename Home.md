@@ -71,6 +71,7 @@ _**On this day our team:**_
 * Created ERD
 ![Imgur](https://i.imgur.com/uNpB25y.png)
 * Created Visualforce Tracking Page
+[Imgur](https://i.imgur.com/pCoOD10.png)
 * Created Visualforce Home Page
 
 ### Day 7 - 12/8)
@@ -80,7 +81,7 @@ _**On this day our team:**_
 
 ### Day 8 - 12/9)
 * Dara created Custom login page:
-  https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/PostalLogin .
+  [Imgur](https://i.imgur.com/54uxFgs.png)
 * Dara created Homepage with examples:
   https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/NeedSupport
 
@@ -98,5 +99,6 @@ _**On this day our team:**_
 
 Day 10 
 * Created Support page so the customer can create a case. Styled all pages. Utilsed header and footer pages as well as controllers. 
+[Imgur](https://i.imgur.com/qGgToNf.png)
 *Confirmed LoginPage, Homepage, Profile, Tracking and Support are styled and working. 
 *changed community to https://qtcustomers-developer-edition.na139.force.com/PostalVF
