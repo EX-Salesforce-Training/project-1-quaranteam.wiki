@@ -92,11 +92,11 @@ _**On this day our team:**_
 ![Imgur](https://i.imgur.com/1UAucxn.png)
 
 ### Day  9- 12/10)
-* Created Visualforce page called List Packages to display list view of mail objects. This way community users can see packages, but with the list view they are seeing all packages, not just their own:
+* Created Visualforce page called List Packages to display list view of mail objects. This way community users can see packages, but with the list view they are seeing all packages, not just their own
 ![Imgur](https://i.imgur.com/ye55vsA.png)
 
 Day 10 
 * Created Support page so the customer can create a case. Styled all pages. Utilsed header and footer pages as well as controllers. 
-[!Imgur](https://i.imgur.com/qGgToNf.png)
+![Imgur](https://i.imgur.com/qGgToNf.png)
 *Confirmed LoginPage, Homepage, Profile, Tracking and Support are styled and working. 
 *changed community to https://qtcustomers-developer-edition.na139.force.com/PostalVF
