@@ -81,8 +81,9 @@ _**On this day our team:**_
 
 ### Day 8 - 12/9)
 * Dara created Custom login page
-  ![Imgur](https://i.imgur.com/54uxFgs.png)
+  ![Imgur](https://i.imgur.com/nXwRnbH.png)
 * Dara created Homepage with examples
+ ![Imgur](https://i.imgur.com/54uxFgs.png)
 * Dara uploaded new pages and controllers to git.
 
 * Added a list view to org to set up package info page
