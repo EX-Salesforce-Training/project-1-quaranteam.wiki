@@ -80,11 +80,9 @@ _**On this day our team:**_
 * Presented Community & Heroku Project
 
 ### Day 8 - 12/9)
-* Dara created Custom login page:
-  [Imgur](https://i.imgur.com/54uxFgs.png)
-* Dara created Homepage with examples:
-  https://qtcustomers-developer-edition.na139.force.com/PostalVisualForce/NeedSupport
-
+* Dara created Custom login page
+  ![Imgur](https://i.imgur.com/54uxFgs.png)
+* Dara created Homepage with examples
 * Dara uploaded new pages and controllers to git.
 
 * Added a list view to org to set up package info page
@@ -99,6 +97,6 @@ _**On this day our team:**_
 
 Day 10 
 * Created Support page so the customer can create a case. Styled all pages. Utilsed header and footer pages as well as controllers. 
-[Imgur](https://i.imgur.com/qGgToNf.png)
+[!Imgur](https://i.imgur.com/qGgToNf.png)
 *Confirmed LoginPage, Homepage, Profile, Tracking and Support are styled and working. 
 *changed community to https://qtcustomers-developer-edition.na139.force.com/PostalVF
