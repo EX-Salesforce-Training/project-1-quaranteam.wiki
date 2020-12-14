@@ -100,7 +100,7 @@ _**On this day our team:**_
 *Created a Support page so the customer can create a case. Styled all pages. Utilised header and footer pages as well as controllers. 
 ![Imgur](https://i.imgur.com/qGgToNf.png)
 *Confirmed LoginPage, Homepage, Profile, Tracking, and Support are styled and working. 
-*Changed community to https://qtcustomers-developer-edition.na139.force.com/PostalVF .
-*Created a chat flow to let customers chat directly to customer support live. 
+*Changed community to https://qtcustomers-developer-edition.na139.force.com/PostalVF.
+*Created a chat flow to let customers chat directly to customer support live 
 ![Imgur](https://i.imgur.com/rVziioR.png)
-*Edited object permissions for Postal Customer Profile.*
+*Edited object permissions for Postal Customer Profile.
