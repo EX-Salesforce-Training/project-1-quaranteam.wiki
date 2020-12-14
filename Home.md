@@ -23,7 +23,7 @@ The Epic of the Customer:
 * A customer must create an account in order to access information about their packages.
 * A customer must be able to locate and or change their address and name (information) in the system so that their contact information is accurate.
 * A customer must be able to see all their packages, past, present, and future, so that they can know the delivery status (and be able to notify support if any packages are missing).
-* A customer must see list of past deliveries to check if a package is missing or if there were any errors in delivery.
+* A customer must-see list of past deliveries to check if a package is missing or if there were any errors in delivery.
 * A user must be able to enter a tracking code and find shipping details in order to find information about a specific package.
 
 The Epic of the Support Representative:
@@ -86,7 +86,7 @@ _**On this day our team:**_
  ![Imgur](https://i.imgur.com/54uxFgs.png)
 * Dara uploaded new pages and controllers to git.
 
-* Added a list view to org to set up package info page
+* Added a list view to org to set up a package info page
 ![Imgur](https://i.imgur.com/7q7Az2m.png)
 
 * Updated list view sharing settings so that only community users could see the view
@@ -97,10 +97,10 @@ _**On this day our team:**_
 ![Imgur](https://i.imgur.com/ye55vsA.png)
 
 ### Day 12- 12/13)
-*Created Support page so the customer can create a case. Styled all pages. Utilsed header and footer pages as well as controllers. 
+*Created a Support page so the customer can create a case. Styled all pages. Utilised header and footer pages as well as controllers. 
 ![Imgur](https://i.imgur.com/qGgToNf.png)
-*Confirmed LoginPage, Homepage, Profile, Tracking and Support are styled and working. 
-*Changed community to https://qtcustomers-developer-edition.na139.force.com/PostalVF
-*created a chat flow to let customers chat directly to customer support live. 
-[Imgur](https://i.imgur.com/rVziioR.png)
+*Confirmed LoginPage, Homepage, Profile, Tracking, and Support are styled and working. 
+*Changed community to https://qtcustomers-developer-edition.na139.force.com/PostalVF .
+*Created a chat flow to let customers chat directly to customer support live. 
+![Imgur](https://i.imgur.com/rVziioR.png)
 *Edited object permissions for Postal Customer Profile.*
